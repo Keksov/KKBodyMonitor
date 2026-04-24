@@ -1,0 +1,6 @@
+[submodule "BodyMonitorCore"]
+	path = BodyMonitorCore
+	url = https://github.com/Keksov/BodyMonitorCore.git
+[submodule "SharedPasCore"]
+	path = SharedPasCore
+	url = https://github.com/Keksov/SharedPasCore.git
